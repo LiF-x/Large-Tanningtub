@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "Large-Tanningtub",
   "name": "LiFx Large Tanning Tub",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Adds a Large Tanning Tub from LiF:MMO. Requires the LiFx framework to set $LiFx::createDataXMLS=true so the new object type gets imported to the DB on first start.",
   "authors": [
     "lif-x community"
